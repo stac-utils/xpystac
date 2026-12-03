@@ -33,7 +33,7 @@ jobs:
       - name: checkout repo
         uses: actions/checkout@v7.0.1
 
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
         with:
           python-version: ${{ matrix.python-version }}
 
